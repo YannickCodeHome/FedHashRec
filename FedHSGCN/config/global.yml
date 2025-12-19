@@ -1,5 +1,0 @@
-path:
-  tables: datasets/
-  bashes: cluster_bash/
-  figs: figs/
-  results: results/
